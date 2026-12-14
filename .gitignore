@@ -1,0 +1,6 @@
+# Local files that never belong to the kit
+*.local.*
+*.log
+*.bak
+.DS_Store
+Thumbs.db
